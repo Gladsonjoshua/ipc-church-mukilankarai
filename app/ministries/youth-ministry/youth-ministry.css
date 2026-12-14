@@ -1,0 +1,779 @@
+/* ===== Youth Ministry Page Styles ===== */
+
+/* Hero Section – Full-width immersive */
+.ymHero {
+  position: relative;
+  width: 100%;
+  min-height: 600px;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+}
+
+.ymHeroBg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.ymHeroBg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.ymHeroBg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.97) 0%,
+    rgba(255, 255, 255, 0.92) 30%,
+    rgba(255, 255, 255, 0.6) 50%,
+    rgba(255, 255, 255, 0.1) 70%,
+    transparent 100%
+  );
+}
+
+.ymHeroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 60px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ymHeroLabel {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #1a2b6b;
+  margin-bottom: 16px;
+}
+
+.ymHeroTitle {
+  font-size: 4.5rem;
+  font-weight: 900;
+  line-height: 1.05;
+  color: #0c1b4d;
+  margin-bottom: 24px;
+  max-width: 580px;
+}
+
+.ymHeroTitle .ymScript {
+  font-family: "Great Vibes", cursive;
+  color: #d4a017;
+  font-weight: 400;
+  font-size: 3.8rem;
+}
+
+.ymHeroVerse {
+  font-size: 1rem;
+  color: #374151;
+  line-height: 1.8;
+  max-width: 420px;
+  margin-bottom: 8px;
+}
+
+.ymHeroRef {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #e63946;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+
+/* Leader Card in Hero */
+.ymLeaderCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border-radius: 16px;
+  padding: 18px 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  max-width: 380px;
+  border: 1px solid #f1f5f9;
+}
+
+.ymLeaderPhoto {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  border: 3px solid #e8ecf4;
+  flex-shrink: 0;
+}
+
+.ymLeaderInfo {
+  flex: 1;
+}
+
+.ymLeaderLabel {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #d4a017;
+  margin: 0 0 4px;
+}
+
+.ymLeaderName {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1a2b6b;
+  margin: 0 0 6px;
+}
+
+.ymLeaderDesc {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Quick Nav Bar */
+.ymQuickNav {
+  background: white;
+  border-top: 1px solid #e5e7eb;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  position: relative;
+  z-index: 10;
+}
+
+.ymQuickNavInner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.ymQuickNavItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 12px;
+  cursor: pointer;
+  text-decoration: none;
+  border-right: 1px solid #f1f5f9;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.ymQuickNavItem:last-child {
+  border-right: none;
+}
+
+.ymQuickNavItem:hover {
+  background: #f0f4ff;
+}
+
+.ymQuickNavItem::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 3px;
+  background: #1a2b6b;
+  border-radius: 3px 3px 0 0;
+  transition: width 0.3s ease;
+}
+
+.ymQuickNavItem:hover::after {
+  width: 60%;
+}
+
+.ymNavIcon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1a2b6b;
+}
+
+.ymNavLabel {
+  font-size: 12px;
+  font-weight: 700;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Photo Gallery */
+.ymGallery {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+.ymSectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.ymSectionTitleGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ymSectionIcon {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, #1a2b6b, #2d4a9e);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.ymSectionTitle {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #1a2b6b;
+}
+
+.ymViewAllBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 22px;
+  border: 2px solid #1a2b6b;
+  color: #1a2b6b;
+  background: transparent;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.ymViewAllBtn:hover {
+  background: #1a2b6b;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(26, 43, 107, 0.3);
+}
+
+.ymPhotoGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.ymPhotoCard {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  transition: all 0.4s ease;
+  aspect-ratio: 4/3;
+}
+
+.ymPhotoCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.14);
+}
+
+.ymPhotoCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.ymPhotoCard:hover img {
+  transform: scale(1.08);
+}
+
+.ymPhotoOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(26, 43, 107, 0.7), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  align-items: flex-end;
+  padding: 16px;
+}
+
+.ymPhotoCard:hover .ymPhotoOverlay {
+  opacity: 1;
+}
+
+.ymPhotoOverlay span {
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Activities / Programs Section */
+.ymActivities {
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8ecf8 100%);
+  padding: 60px 24px;
+}
+
+.ymActivitiesInner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.ymActivitiesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.ymActivityCard {
+  background: white;
+  border-radius: 20px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e8ecf8;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.ymActivityCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #1a2b6b, #d4a017);
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+.ymActivityCard:hover::before {
+  transform: scaleX(1);
+}
+
+.ymActivityCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.1);
+}
+
+.ymActivityIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: 0 auto 16px;
+}
+
+.ymActivityCard h4 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a2b6b;
+  margin: 0 0 10px;
+}
+
+.ymActivityCard p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Fund / Support Section */
+.ymSupport {
+  padding: 60px 24px;
+  background: white;
+}
+
+.ymSupportInner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  background: linear-gradient(135deg, #1a2b6b 0%, #2d4a9e 100%);
+  border-radius: 28px;
+  padding: 48px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.ymSupportInner::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  border: 3px solid rgba(212, 160, 23, 0.2);
+  border-radius: 50%;
+}
+
+.ymSupportInner::after {
+  content: "";
+  position: absolute;
+  bottom: -30px;
+  left: -30px;
+  width: 120px;
+  height: 120px;
+  border: 3px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+}
+
+.ymSupportText {
+  flex: 1;
+  position: relative;
+  z-index: 2;
+}
+
+.ymSupportTitle {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.ymSupportDesc {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #bfdbfe;
+  margin-bottom: 24px;
+}
+
+.ymGiveBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #d4a017, #f59e0b);
+  color: #1a2b6b;
+  border: none;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 24px rgba(212, 160, 23, 0.4);
+  text-decoration: none;
+}
+
+.ymGiveBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px rgba(212, 160, 23, 0.55);
+}
+
+.ymSupportVisual {
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.ymSupportIcon {
+  width: 180px;
+  height: 180px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 72px;
+  border: 2px solid rgba(212, 160, 23, 0.3);
+}
+
+/* Events Section */
+.ymEvents {
+  background: #f8fafc;
+  padding: 60px 24px;
+}
+
+.ymEventsInner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.ymEventsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.ymEventCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f1f5f9;
+  transition: all 0.3s ease;
+}
+
+.ymEventCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.1);
+}
+
+.ymEventIconBox {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.ymEventInfo h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a2b6b;
+  margin: 0 0 4px;
+}
+
+.ymEventInfo .ymEventTime {
+  font-size: 13px;
+  color: #d4a017;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.ymEventInfo .ymEventDesc {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Bible Verse / Quote */
+.ymVerse {
+  background: linear-gradient(135deg, #0c1b4d 0%, #1a2b6b 100%);
+  padding: 60px 24px;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.ymVerse::before {
+  content: "✝";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 300px;
+  opacity: 0.03;
+  color: white;
+}
+
+.ymVerseInner {
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.ymVerseQuote {
+  font-size: 1.35rem;
+  line-height: 1.9;
+  font-style: italic;
+  color: #e0e7ff;
+  margin-bottom: 16px;
+}
+
+.ymVerseRef {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #d4a017;
+  letter-spacing: 1px;
+}
+
+/* About Section */
+.ymAbout {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+.ymAboutGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.ymAboutCard {
+  background: white;
+  border-radius: 20px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f1f5f9;
+  transition: all 0.4s ease;
+}
+
+.ymAboutCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.1);
+}
+
+.ymAboutCardIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin: 0 auto 16px;
+}
+
+.ymAboutCard h4 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1a2b6b;
+  margin: 0 0 10px;
+}
+
+.ymAboutCard p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .ymHero {
+    min-height: 500px;
+  }
+
+  .ymHeroTitle {
+    font-size: 3.2rem;
+  }
+
+  .ymHeroTitle .ymScript {
+    font-size: 2.8rem;
+  }
+
+  .ymHeroBg::after {
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.97) 0%,
+      rgba(255, 255, 255, 0.95) 40%,
+      rgba(255, 255, 255, 0.75) 65%,
+      rgba(255, 255, 255, 0.4) 100%
+    );
+  }
+
+  .ymPhotoGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ymActivitiesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .ymSupportInner {
+    flex-direction: column;
+    text-align: center;
+    padding: 36px 28px;
+  }
+
+  .ymEventsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .ymAboutGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .ymQuickNavInner {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .ymHero {
+    min-height: auto;
+  }
+
+  .ymHeroBg::after {
+    background: linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.97) 0%,
+      rgba(255, 255, 255, 0.9) 50%,
+      rgba(255, 255, 255, 0.7) 80%,
+      rgba(255, 255, 255, 0.5) 100%
+    );
+  }
+
+  .ymHeroContent {
+    padding: 32px 20px 40px;
+  }
+
+  .ymHeroTitle {
+    font-size: 2.4rem;
+  }
+
+  .ymHeroTitle .ymScript {
+    font-size: 2.2rem;
+  }
+
+  .ymHeroVerse {
+    font-size: 0.9rem;
+  }
+
+  .ymLeaderCard {
+    max-width: 100%;
+  }
+
+  .ymQuickNavInner {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .ymQuickNavItem {
+    padding: 14px 8px;
+  }
+
+  .ymNavLabel {
+    font-size: 10px;
+  }
+
+  .ymPhotoGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .ymSupportInner {
+    padding: 28px 20px;
+  }
+
+  .ymSectionTitle {
+    font-size: 1.4rem;
+  }
+}

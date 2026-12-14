@@ -1,0 +1,359 @@
+/* Top Bar */
+
+.topBar {
+  background: linear-gradient(90deg, #0d3f8f, #002766);
+  color: white;
+  font-size: 14px;
+}
+
+.topContent {
+  max-width: 1400px;
+  margin: auto;
+  padding: 10px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.serviceText {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tamilText {
+  font-weight: 500;
+}
+
+.topRight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 12px;
+}
+
+.socialIcons a {
+  width: 28px;
+  height: 28px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+.socialIcons a:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.08);
+}
+
+.socialIcons a.facebook {
+  background: #1877F2;
+}
+
+.socialIcons a.facebook:hover {
+  background: #1565c0;
+}
+
+.socialIcons a.instagram {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.socialIcons a.instagram:hover {
+  filter: brightness(1.15);
+}
+
+.socialIcons a.youtube {
+  background: #FF0000;
+}
+
+.socialIcons a.youtube:hover {
+  background: #cc0000;
+}
+
+.languageSwitch {
+  display: flex;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.languageSwitch button {
+  background: transparent;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  cursor: pointer;
+}
+
+.activeLang {
+  background: #0b2f72 !important;
+}
+
+/* Main Navbar */
+
+.navbar {
+  background: white;
+  height: 110px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 50px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logoImg {
+  width: 115px;
+  height: 115px;
+  object-fit: contain;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  filter: drop-shadow(0 2px 8px rgba(0,0,0,0.18));
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.35s ease;
+  cursor: zoom-in;
+}
+
+.logoImg:hover {
+  transform: scale(1.4);
+  filter: drop-shadow(0 8px 20px rgba(0,0,0,0.28));
+  z-index: 100;
+  position: relative;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #14213d;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #0d3f8f;
+}
+
+.visitBtn {
+  background: #d79c2f;
+  color: white;
+  border: none;
+  padding: 16px 28px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.visitBtn:hover {
+  background: #c88a1f;
+}
+
+/* Hamburger Menu Button */
+.hamburger {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #0d3f8f;
+  padding: 8px;
+}
+
+/* Mobile Menu */
+.mobileMenu {
+  display: none;
+  background: white;
+  border-top: 2px solid #0d3f8f;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.mobileMenuList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+}
+
+.mobileMenuList li {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.mobileMenuList a {
+  display: block;
+  padding: 16px 20px;
+  text-decoration: none;
+  color: #14213d;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.mobileMenuList a:hover {
+  background: #f5f5f5;
+  color: #0d3f8f;
+}
+
+.mobileCta {
+  padding: 12px 20px !important;
+}
+
+.mobileVisitBtn {
+  width: 100%;
+  background: #d79c2f;
+  color: white;
+  border: none;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mobileVisitBtn:hover {
+  background: #c88a1f;
+}
+
+.desktopActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .topContent {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 20px;
+  }
+
+  .serviceText {
+    font-size: 12px;
+  }
+
+  .tamilText {
+    display: none;
+  }
+
+  .topRight {
+    gap: 12px;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .socialIcons {
+    gap: 8px;
+  }
+
+  .socialIcons a {
+    width: 24px;
+    height: 24px;
+    font-size: 12px;
+  }
+
+  .languageSwitch {
+    display: flex;
+  }
+
+  .languageSwitch button {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .navbar {
+    padding: 10px 16px;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+  }
+
+  /* Logo on LEFT END */
+  .logoSection {
+    order: 1;
+    gap: 0;
+    flex: none;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Hamburger on RIGHT END */
+  .hamburger {
+    display: block;
+    order: 2;
+    margin-left: auto;
+  }
+
+  .desktopActions {
+    display: none !important;
+  }
+
+  .logoImg {
+    width: 75px;
+    height: 75px;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .visitBtn {
+    display: none;
+  }
+
+  .mobileMenu {
+    display: block;
+    width: 100%;
+    order: 3;
+  }
+}
+
+.visitBtn:hover {
+  background: #bf861d;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .menu {
+    gap: 18px;
+  }
+
+  .logoSection h1 {
+    font-size: 28px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .topContent {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
