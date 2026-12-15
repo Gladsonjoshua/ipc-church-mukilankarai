@@ -2,13 +2,24 @@ import UpcomingEvents from "./UpcomingEvents";
 import GallerySection from "./GallerySection";
 import MinistriesSection from "./MinistriesSection";
 import HeroSection from "./HeroSection";
+import MonthlyProverbSection from "./MonthlyProverbSection";
+import DailyProverbsSlider from "./DailyProverbsSlider";
+import { getKolkataIsoDate } from "../lib/kolkataDate";
 
 export default function Home() {
+  const initialDateKey = getKolkataIsoDate();
+
   return (
     <main className="bg-gray-50">
 
       {/* HERO SECTION */}
       <HeroSection />
+
+      {/* PROVERB OF THE MONTH SECTION */}
+      <MonthlyProverbSection initialDateKey={initialDateKey} />
+
+      {/* DAILY PROVERBS SLIDER SECTION */}
+      <DailyProverbsSlider initialDateKey={initialDateKey} />
 
       {/* CHURCH PHOTO SECTION */}
       <section className="py-16 px-6 bg-white">

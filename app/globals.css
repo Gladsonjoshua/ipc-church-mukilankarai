@@ -31,6 +31,10 @@ body {
   font-family: "Great Vibes", cursive;
 }
 
+.font-tamil {
+  font-family: "Noto Sans Tamil", "Nirmala UI", "Latha", "Vijaya", "Tamil Sangam MN", sans-serif;
+}
+
 /* Animation Keyframes */
 @keyframes fadeInUp {
   from {
