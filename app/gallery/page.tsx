@@ -4,72 +4,8 @@ import { useState } from "react";
 import Link from "next/link";
 import { ZoomIn } from "lucide-react";
 import Lightbox from "@/app/components/Lightbox";
+import { GALLERY_CATEGORIES, GALLERY_IMAGES } from "@/app/data/gallery";
 import "@/app/animations.css";
-
-const galleryImages = [
-  {
-    src: "https://images.unsplash.com/photo-1438032005730-c779502df39b?auto=format&fit=crop&q=80&w=800",
-    title: "Sunday Morning Worship",
-    category: "Worship",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1518621736915-f371c4198c2d?auto=format&fit=crop&q=80&w=800",
-    title: "Baptism Ceremony",
-    category: "Baptism",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&q=80&w=800",
-    title: "Outdoor Picnic Gathering",
-    category: "Fellowship",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?auto=format&fit=crop&q=80&w=800",
-    title: "Sunday Congregation",
-    category: "Worship",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&q=80&w=800",
-    title: "Weekly Bible Study Group",
-    category: "Ministry",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1511649475100-24b94f13437e?auto=format&fit=crop&q=80&w=800",
-    title: "Youth Praise & Worship",
-    category: "Youth",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800",
-    title: "Baptismal Service Prayer",
-    category: "Baptism",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&q=80&w=800",
-    title: "Community Dinner",
-    category: "Fellowship",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800",
-    title: "Youth Group Discussion",
-    category: "Youth",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&q=80&w=800",
-    title: "Youth Choir Practice",
-    category: "Youth",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1455734729978-db1ab4f48799?auto=format&fit=crop&q=80&w=800",
-    title: "Women's Fellowship Meeting",
-    category: "Ministry",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1544427920-c49ccfb85579?auto=format&fit=crop&q=80&w=800",
-    title: "Devotional & Bible Reading",
-    category: "Ministry",
-  },
-];
-
-const categories = ["All", "Worship", "Baptism", "Fellowship", "Youth", "Ministry"];
 
 export default function GalleryPage() {
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -78,8 +14,8 @@ export default function GalleryPage() {
 
   // Filter images based on selected category
   const filteredImages = selectedCategory === "All"
-    ? galleryImages
-    : galleryImages.filter((img) => img.category === selectedCategory);
+    ? GALLERY_IMAGES
+    : GALLERY_IMAGES.filter((img) => img.category === selectedCategory);
 
   const openLightbox = (index: number) => {
     setCurrentIndex(index);
@@ -128,7 +64,7 @@ export default function GalleryPage() {
       <section className="py-12 bg-white border-b border-gray-200">
         <div className="container mx-auto px-4">
           <div className="flex flex-wrap items-center justify-center gap-3">
-            {categories.map((category, index) => (
+            {GALLERY_CATEGORIES.map((category, index) => (
               <button
                 key={category}
                 onClick={() => {

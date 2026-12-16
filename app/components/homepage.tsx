@@ -15,11 +15,11 @@ export default function Home() {
       {/* HERO SECTION */}
       <HeroSection />
 
-      {/* PROVERB OF THE MONTH SECTION */}
-      <MonthlyProverbSection initialDateKey={initialDateKey} />
-
       {/* DAILY PROVERBS SLIDER SECTION */}
       <DailyProverbsSlider initialDateKey={initialDateKey} />
+
+      {/* PROVERB OF THE MONTH SECTION */}
+      <MonthlyProverbSection initialDateKey={initialDateKey} />
 
       {/* CHURCH PHOTO SECTION */}
       <section className="py-16 px-6 bg-white">

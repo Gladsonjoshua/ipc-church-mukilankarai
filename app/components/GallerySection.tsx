@@ -4,39 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ZoomIn } from "lucide-react";
 import Lightbox from "./Lightbox";
-
-const homepageImages = [
-  {
-    src: "https://images.unsplash.com/photo-1438032005730-c779502df39b?auto=format&fit=crop&q=80&w=800",
-    title: "Worship Gathering",
-    category: "Worship",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1518621736915-f371c4198c2d?auto=format&fit=crop&q=80&w=800",
-    title: "Water Baptism",
-    category: "Baptism",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&q=80&w=800",
-    title: "Outdoor Fellowship",
-    category: "Fellowship",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?auto=format&fit=crop&q=80&w=800",
-    title: "Sunday Congregation",
-    category: "Service",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&q=80&w=800",
-    title: "Weekly Bible Study",
-    category: "Ministry",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1511649475100-24b94f13437e?auto=format&fit=crop&q=80&w=800",
-    title: "Youth Praise & Worship",
-    category: "Youth",
-  },
-];
+import { GALLERY_IMAGES } from "../data/gallery";
 
 export default function GallerySection() {
   const [isOpen, setIsOpen] = useState(false);
@@ -48,11 +16,11 @@ export default function GallerySection() {
   };
 
   const handlePrev = () => {
-    setCurrentIndex((prev) => (prev === 0 ? homepageImages.length - 1 : prev - 1));
+    setCurrentIndex((prev) => (prev === 0 ? GALLERY_IMAGES.length - 1 : prev - 1));
   };
 
   const handleNext = () => {
-    setCurrentIndex((prev) => (prev === homepageImages.length - 1 ? 0 : prev + 1));
+    setCurrentIndex((prev) => (prev === GALLERY_IMAGES.length - 1 ? 0 : prev + 1));
   };
 
   return (
@@ -79,7 +47,7 @@ export default function GallerySection() {
 
         {/* Image Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {homepageImages.map((image, index) => (
+          {GALLERY_IMAGES.map((image, index) => (
             <div
               key={index}
               onClick={() => openLightbox(index)}
@@ -118,7 +86,7 @@ export default function GallerySection() {
 
       {/* Lightbox Modal */}
       <Lightbox
-        images={homepageImages}
+        images={GALLERY_IMAGES}
         currentIndex={currentIndex}
         isOpen={isOpen}
         onClose={() => setIsOpen(false)}
